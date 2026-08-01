@@ -117,4 +117,4 @@ The implementation is considered successful when:
 
 **Project Overview**
 
-![Project Overview](../screenshots/01-project-home.png)
+![Project Overview](../screenshots/01-production-workflow-board.png)
