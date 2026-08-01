@@ -135,6 +135,13 @@ The implementation includes:
 - Project documentation
 
 ---
+---
+
+## Related Screenshot
+
+**Manufacturing Workflow**
+
+![Manufacturing Workflow](../screenshots/03-board-with-production-tasks.png)
 
 # Expected Benefits
 
