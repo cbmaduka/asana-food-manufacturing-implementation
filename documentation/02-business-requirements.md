@@ -135,13 +135,6 @@ The implementation includes:
 - Project documentation
 
 ---
----
-
-## Related Screenshot
-
-**Manufacturing Workflow**
-
-![Manufacturing Workflow](../screenshots/03-board-with-production-tasks.png)
 
 # Expected Benefits
 
@@ -153,3 +146,11 @@ Following implementation, GreenHarvest Foods Ltd. is expected to achieve:
 - Faster reporting
 - Increased visibility into manufacturing operations
 - Standardized production management processes
+
+- ---
+
+## Related Screenshot
+
+**Production Workflow with Tasks**
+
+![Production Workflow with Tasks](../screenshots/02-production-workflow-with-tasks.png)
