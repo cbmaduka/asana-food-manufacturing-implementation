@@ -176,6 +176,6 @@ The workflow successfully transforms traditional manufacturing activities into a
 
 ## Related Screenshot
 
-**Production Workflow Board**
+**Project Customization Panel**
 
-![Production Workflow](../screenshots/03-board-with-production-tasks.png)
+![Project Customization Panel](../screenshots/03-customize-panel.png)
