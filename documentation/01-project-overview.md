@@ -110,3 +110,11 @@ The implementation is considered successful when:
 - Form Design
 - Resource Planning
 - Operational Documentation
+
+---
+
+## Related Screenshot
+
+**Project Overview**
+
+![Project Overview](../screenshots/01-project-home.png)
