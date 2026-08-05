@@ -320,6 +320,17 @@ The completed implementation demonstrates how Asana can help a food manufacturin
 
 This project was created to demonstrate practical Asana administration, project management, workflow automation, reporting, and operational process-design skills within a food manufacturing business scenario.
 
+---
+
+## Live Repository
+
+🔗 **GitHub Repository**
+
+https://github.com/cbmaduka/asana-food-manufacturing-implementation
+
+This repository contains the complete Asana implementation, including project configuration, workflow design, automation rules, custom fields, production request forms, dashboards, timeline planning, screenshots, and implementation documentation.
+
+
 # Author
 
 ## Chika Blessing
